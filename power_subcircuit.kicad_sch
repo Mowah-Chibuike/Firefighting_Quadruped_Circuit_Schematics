@@ -1,0 +1,12 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a4b6a978-6b49-4fc4-a3d4-9b41e604bcd9")
+	(paper "A4")
+	(title_block
+		(title "Power Subcircuit")
+		(date "2026-12-17")
+	)
+	(lib_symbols)
+)
