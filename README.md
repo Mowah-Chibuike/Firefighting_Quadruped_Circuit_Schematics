@@ -1,0 +1,1 @@
+# Firefighting Quadruped Schematic Diagram
