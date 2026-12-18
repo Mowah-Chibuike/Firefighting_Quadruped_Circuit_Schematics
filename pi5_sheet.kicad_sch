@@ -3323,7 +3323,7 @@
 		(uuid "feeec721-823a-47f2-973d-976de993091f")
 	)
 	(hierarchical_label "SPI0_CE0"
-		(shape input)
+		(shape output)
 		(at 104.14 78.74 0)
 		(effects
 			(font
@@ -3334,7 +3334,7 @@
 		(uuid "19596797-7156-4b3c-98a5-643135177218")
 	)
 	(hierarchical_label "I2C1_SDA"
-		(shape input)
+		(shape bidirectional)
 		(at 58.42 53.34 180)
 		(effects
 			(font
@@ -3345,7 +3345,7 @@
 		(uuid "34f090b5-f5e0-4a4a-9568-45af23d790e0")
 	)
 	(hierarchical_label "I2C3_SCL"
-		(shape input)
+		(shape bidirectional)
 		(at 58.42 86.36 180)
 		(effects
 			(font
@@ -3356,7 +3356,7 @@
 		(uuid "3af7fc1c-f15a-451c-8752-c50cfe88fdc7")
 	)
 	(hierarchical_label "I2C1_SCL"
-		(shape input)
+		(shape bidirectional)
 		(at 58.42 55.88 180)
 		(effects
 			(font
@@ -3378,7 +3378,7 @@
 		(uuid "893e3bd3-501c-4237-b1f9-22345082f2e2")
 	)
 	(hierarchical_label "SPI0_MISO"
-		(shape input)
+		(shape output)
 		(at 58.42 76.2 180)
 		(effects
 			(font
@@ -3389,7 +3389,7 @@
 		(uuid "95433bbe-aacf-46fb-b4e9-756ab3401521")
 	)
 	(hierarchical_label "SPI0_MOSI"
-		(shape input)
+		(shape output)
 		(at 58.42 73.66 180)
 		(effects
 			(font
@@ -3411,7 +3411,7 @@
 		(uuid "a043a9ff-81c4-4beb-8433-f7ddab7998ec")
 	)
 	(hierarchical_label "I2C3_SDA"
-		(shape input)
+		(shape bidirectional)
 		(at 58.42 58.42 180)
 		(effects
 			(font
@@ -3422,7 +3422,7 @@
 		(uuid "c0feaf06-64cf-44d1-8c19-66eec08e1c06")
 	)
 	(hierarchical_label "CO_UART_TX"
-		(shape input)
+		(shape output)
 		(at 104.14 58.42 0)
 		(effects
 			(font

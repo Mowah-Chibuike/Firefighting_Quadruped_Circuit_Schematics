@@ -96,7 +96,7 @@
 				(justify right)
 			)
 		)
-		(pin "CO_UART_TX" input
+		(pin "CO_UART_TX" output
 			(at 111.76 35.56 0)
 			(uuid "d41fd097-5ab6-4d2a-801a-ea7140152c23")
 			(effects
@@ -106,7 +106,7 @@
 				(justify right)
 			)
 		)
-		(pin "I2C1_SCL" input
+		(pin "I2C1_SCL" bidirectional
 			(at 76.2 33.02 180)
 			(uuid "f3978d7f-5284-44ed-b12b-d28449a0b946")
 			(effects
@@ -116,7 +116,7 @@
 				(justify left)
 			)
 		)
-		(pin "I2C1_SDA" input
+		(pin "I2C1_SDA" bidirectional
 			(at 76.2 35.56 180)
 			(uuid "d95dd796-28e9-4e47-93a8-854e0b6516bf")
 			(effects
@@ -126,7 +126,7 @@
 				(justify left)
 			)
 		)
-		(pin "I2C3_SCL" input
+		(pin "I2C3_SCL" bidirectional
 			(at 76.2 38.1 180)
 			(uuid "fc0ac95c-e259-4409-83fb-af2cbc24f3d9")
 			(effects
@@ -136,7 +136,7 @@
 				(justify left)
 			)
 		)
-		(pin "I2C3_SDA" input
+		(pin "I2C3_SDA" bidirectional
 			(at 76.2 40.64 180)
 			(uuid "79ee604b-bbc2-4d79-bb84-3c7b4352fa85")
 			(effects
@@ -146,7 +146,7 @@
 				(justify left)
 			)
 		)
-		(pin "SPI0_CE0" input
+		(pin "SPI0_CE0" output
 			(at 111.76 38.1 0)
 			(uuid "3f4cf4a0-0cb0-4539-b9a9-bccbb1f319a7")
 			(effects
@@ -156,7 +156,7 @@
 				(justify right)
 			)
 		)
-		(pin "SPI0_MISO" input
+		(pin "SPI0_MISO" output
 			(at 76.2 43.18 180)
 			(uuid "8a3c28ac-4b94-499b-b367-0ed5f6d50412")
 			(effects
@@ -166,7 +166,7 @@
 				(justify left)
 			)
 		)
-		(pin "SPI0_MOSI" input
+		(pin "SPI0_MOSI" output
 			(at 76.2 45.72 180)
 			(uuid "94f6c003-7c88-40cf-ac6f-b502cbfcb470")
 			(effects
