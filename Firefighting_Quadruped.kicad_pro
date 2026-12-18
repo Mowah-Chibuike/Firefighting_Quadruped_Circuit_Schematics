@@ -449,6 +449,10 @@
     [
       "fed2cb14-78e7-4cbd-a82a-240d67d34e67",
       "Sensors Sheet"
+    ],
+    [
+      "9c84ee2f-ef00-48c6-ad38-9ea7d1a94060",
+      "ESP32 Sheet"
     ]
   ],
   "text_variables": {},
