@@ -430,7 +430,7 @@
         "uuid": "e1926e9f-8dbe-47f8-a71d-8a8cc2e5fbef"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-23,C1-2,F1,J1-5,NT1,PS1-2,SW1,U1",
+    "used_designators": "#FLG1-2,#PWR1-31,C1-2,F1,J1-6,NT1,PS1-2,SW1,U1-5",
     "variants": []
   },
   "sheets": [
@@ -445,6 +445,10 @@
     [
       "2a15f6e0-d1f5-45d8-9811-4c06bbb08f09",
       "Pi 5 Sheet"
+    ],
+    [
+      "fed2cb14-78e7-4cbd-a82a-240d67d34e67",
+      "Sensors Sheet"
     ]
   ],
   "text_variables": {},

@@ -9,8 +9,24 @@
 	)
 	(lib_symbols)
 	(no_connect
+		(at 127.508 45.72)
+		(uuid "0af6469d-b708-4da1-8d6f-a9b3d572948a")
+	)
+	(no_connect
+		(at 127.508 43.18)
+		(uuid "0d4b7401-5bde-47d3-ba25-f4f691fde71f")
+	)
+	(no_connect
 		(at 76.2 33.02)
 		(uuid "2b0203f5-ccc1-4cbd-804d-1bda6a0d1986")
+	)
+	(no_connect
+		(at 127.508 40.64)
+		(uuid "32358a05-bbfa-4024-b4d9-ec525c2dca0d")
+	)
+	(no_connect
+		(at 127.508 33.02)
+		(uuid "3a5b9f72-0b8b-41da-beee-4a2bf7258b43")
 	)
 	(no_connect
 		(at 76.2 43.18)
@@ -21,8 +37,16 @@
 		(uuid "4b53bb13-b529-47a1-afcb-b672ed549581")
 	)
 	(no_connect
+		(at 127.508 30.48)
+		(uuid "516015a1-98a8-42e1-8df0-d541a86be13a")
+	)
+	(no_connect
 		(at 76.2 45.72)
 		(uuid "6cdda180-7d4f-4bc6-b5f9-dd5ea08e8957")
+	)
+	(no_connect
+		(at 127.508 48.26)
+		(uuid "73d9faab-1355-4839-b601-86bf0d8eba97")
 	)
 	(no_connect
 		(at 76.2 35.56)
@@ -31,6 +55,10 @@
 	(no_connect
 		(at 76.2 48.26)
 		(uuid "862db72b-80f0-4692-8670-22628016d5dc")
+	)
+	(no_connect
+		(at 127.508 35.56)
+		(uuid "876b6b9c-2aba-4d9a-9420-7ebfa8e8b5fb")
 	)
 	(no_connect
 		(at 111.76 33.02)
@@ -47,6 +75,10 @@
 	(no_connect
 		(at 111.76 38.1)
 		(uuid "d73c9adf-3f40-4514-b3ba-bd1605b6b104")
+	)
+	(no_connect
+		(at 127.508 38.1)
+		(uuid "f5a5dbb0-79f9-4820-8e98-c7a6872ea34e")
 	)
 	(sheet
 		(at 76.2 28.194)
@@ -236,6 +268,132 @@
 			(project "Firefighting_Quadruped"
 				(path "/e1926e9f-8dbe-47f8-a71d-8a8cc2e5fbef"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 127.508 27.94)
+		(size 36.576 43.688)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fed2cb14-78e7-4cbd-a82a-240d67d34e67")
+		(property "Sheetname" "Sensors Sheet"
+			(at 127.508 27.2284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensors.kicad_sch"
+			(at 127.508 72.2126 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CO_UART_RX" output
+			(at 127.508 30.48 180)
+			(uuid "d1e25500-261d-48be-b383-4ce2c25bb49d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CO_UART_TX" input
+			(at 127.508 33.02 180)
+			(uuid "296d31a5-abd2-44e3-855a-ccbc8cdd3f54")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C1_SCL" bidirectional
+			(at 127.508 35.56 180)
+			(uuid "041abd4d-ac01-4fd5-bb04-dca69b2f9665")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C1_SDA" bidirectional
+			(at 127.508 38.1 180)
+			(uuid "884c4ea1-8a8f-4982-a66d-5cb55d151727")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI0_CE0" input
+			(at 127.508 40.64 180)
+			(uuid "70072857-cb60-4ab2-a525-84c0cb6c386f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI0_MISO" output
+			(at 127.508 43.18 180)
+			(uuid "ed18765c-c772-42f2-9753-a4bc7ec83a56")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI0_MOSI" input
+			(at 127.508 45.72 180)
+			(uuid "9e9b8648-acd4-4394-80e8-b233b457f0ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI0_SCLK" input
+			(at 127.508 48.26 180)
+			(uuid "b3f03e8d-9134-4671-8fdd-bc571e4614f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Firefighting_Quadruped"
+				(path "/e1926e9f-8dbe-47f8-a71d-8a8cc2e5fbef"
+					(page "4")
 				)
 			)
 		)
