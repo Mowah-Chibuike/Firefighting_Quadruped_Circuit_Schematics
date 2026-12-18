@@ -243,16 +243,16 @@
 				)
 			)
 		)
-		(symbol "BNO085_Module_0_1"
+		(symbol "BNO085_Module_1_1"
 			(rectangle
 				(start -17.78 15.24)
 				(end 17.78 -15.24)
 				(stroke
 					(width 0)
-					(type default)
+					(type solid)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -1258,16 +1258,16 @@
 				)
 			)
 		)
-		(symbol "ESP32S3_DevkitC_0_1"
+		(symbol "ESP32S3_DevkitC_1_1"
 			(rectangle
 				(start -17.78 29.21)
 				(end 17.78 -28.702)
 				(stroke
 					(width 0)
-					(type default)
+					(type solid)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -2551,20 +2551,18 @@
 				)
 			)
 		)
-		(symbol "ST3215_servo_0_1"
+		(symbol "ST3215_servo_1_1"
 			(rectangle
 				(start -5.08 0)
 				(end 5.08 -7.62)
 				(stroke
 					(width 0)
-					(type default)
+					(type solid)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
-		)
-		(symbol "ST3215_servo_1_1"
 			(pin bidirectional line
 				(at -7.62 -1.524 0)
 				(length 2.54)
@@ -2575,7 +2573,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2584,7 +2582,7 @@
 				)
 			)
 			(pin power_in line
-				(at -7.62 -3.81 0)
+				(at -7.62 -4.064 0)
 				(length 2.54)
 				(name "+"
 					(effects
@@ -2593,7 +2591,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2602,7 +2600,7 @@
 				)
 			)
 			(pin power_in line
-				(at -7.62 -6.096 0)
+				(at -7.62 -6.604 0)
 				(length 2.54)
 				(name "-"
 					(effects
@@ -2611,7 +2609,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2697,6 +2695,24 @@
 		)
 		(symbol "US-100_MODULE_1_1"
 			(pin passive line
+				(at 0 5.08 270)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
 				(at -10.16 -2.54 0)
 				(length 2.54)
 				(name "TXD"
@@ -2706,7 +2722,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2724,25 +2740,7 @@
 						)
 					)
 				)
-				(number ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 5.08 270)
-				(length 2.54)
-				(name "VCC"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number ""
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2760,7 +2758,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4076,7 +4074,7 @@
 		(symbol "Waveshare_Bus_Servo_Adapter_A_1_1"
 			(rectangle
 				(start -7.62 0)
-				(end 7.62 -15.494)
+				(end 7.62 -15.24)
 				(stroke
 					(width 0)
 					(type solid)
@@ -4084,42 +4082,6 @@
 				(fill
 					(type color)
 					(color 255 255 194 1)
-				)
-			)
-			(pin passive line
-				(at -10.16 -5.334 0)
-				(length 2.54)
-				(name "TXD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -10.16 -8.128 0)
-				(length 2.54)
-				(name "RXD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
 				)
 			)
 			(pin passive line
@@ -4132,7 +4094,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4141,16 +4103,16 @@
 				)
 			)
 			(pin passive line
-				(at 0 -18.034 90)
+				(at -10.16 -5.08 0)
 				(length 2.54)
-				(name "GND"
+				(name "TXD"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number ""
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4159,7 +4121,25 @@
 				)
 			)
 			(pin passive line
-				(at 10.16 -5.334 180)
+				(at -10.16 -7.62 0)
+				(length 2.54)
+				(name "RXD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 -5.08 180)
 				(length 2.54)
 				(name "VCC"
 					(effects
@@ -4168,7 +4148,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4177,7 +4157,7 @@
 				)
 			)
 			(pin passive line
-				(at 10.16 -8.128 180)
+				(at 10.16 -7.62 180)
 				(length 2.54)
 				(name "SIG"
 					(effects
@@ -4186,7 +4166,25 @@
 						)
 					)
 				)
-				(number ""
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -17.78 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
 					(effects
 						(font
 							(size 1.27 1.27)

@@ -1648,6 +1648,12 @@
 		(uuid "19d8faa9-981a-4fc2-adda-5870f0c4e3c0")
 	)
 	(junction
+		(at 119.38 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "636bc5a6-12df-4dfe-8a23-0f5dc9e096e1")
+	)
+	(junction
 		(at 111.76 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1817,6 +1823,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 93.98) (xy 121.92 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f84e875-00e1-49c2-9e7e-aaf5b05b897e")
+	)
+	(wire
+		(pts
 			(xy 111.76 104.14) (xy 111.76 101.6)
 		)
 		(stroke
@@ -1877,7 +1893,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 93.98) (xy 121.92 93.98)
+			(xy 116.84 93.98) (xy 119.38 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1926,7 +1942,7 @@
 		(uuid "a85b0bb4-7c48-48fc-8594-0e93a74c5cbe")
 	)
 	(global_label "VSERVO"
-		(shape input)
+		(shape output)
 		(at 121.92 93.98 0)
 		(fields_autoplaced yes)
 		(effects
@@ -2753,6 +2769,83 @@
 			(project "Firefighting_Quadruped"
 				(path "/e1926e9f-8dbe-47f8-a71d-8a8cc2e5fbef/b4b006d6-4506-4002-b0b5-0a7c3e6a6f3b"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 119.38 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8722d8c1-05b4-42d1-af71-a0a341c5b34b")
+		(property "Reference" "#FLG03"
+			(at 119.38 92.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 121.666 90.424 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 119.38 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9423c43d-719e-4ff6-8b78-4d5a2cedaf47")
+		)
+		(instances
+			(project "Firefighting_Quadruped"
+				(path "/e1926e9f-8dbe-47f8-a71d-8a8cc2e5fbef/b4b006d6-4506-4002-b0b5-0a7c3e6a6f3b"
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
