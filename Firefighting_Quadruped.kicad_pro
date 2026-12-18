@@ -430,7 +430,7 @@
         "uuid": "e1926e9f-8dbe-47f8-a71d-8a8cc2e5fbef"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-8,C1-2,F1,J1,NT1,PS1-2,SW1,U1",
+    "used_designators": "#FLG1-2,#PWR1-22,C1-2,F1,J1-5,NT1,PS1-2,SW1,U1",
     "variants": []
   },
   "sheets": [
@@ -441,6 +441,10 @@
     [
       "b4b006d6-4506-4002-b0b5-0a7c3e6a6f3b",
       "Power Subcircuit"
+    ],
+    [
+      "2a15f6e0-d1f5-45d8-9811-4c06bbb08f09",
+      "Pi 5 Sheet"
     ]
   ],
   "text_variables": {},

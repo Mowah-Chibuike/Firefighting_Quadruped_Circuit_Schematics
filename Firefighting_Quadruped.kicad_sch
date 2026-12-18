@@ -9,6 +9,52 @@
 	)
 	(lib_symbols)
 	(sheet
+		(at 76.2 28.194)
+		(size 36.068 42.926)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2a15f6e0-d1f5-45d8-9811-4c06bbb08f09")
+		(property "Sheetname" "Pi 5 Sheet"
+			(at 76.2 27.4824 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pi5_sheet.kicad_sch"
+			(at 76.2 71.7046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Firefighting_Quadruped"
+				(path "/e1926e9f-8dbe-47f8-a71d-8a8cc2e5fbef"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 25.4 27.94)
 		(size 33.02 43.18)
 		(exclude_from_sim no)
